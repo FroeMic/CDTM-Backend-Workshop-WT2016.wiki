@@ -1,6 +1,6 @@
 # CDTM Backend Course
 
-![](https://github.com/FroeMic/CDTM-Backend-Course/blob/master/tutorial/EventImage.jpg)
+<img src="https://github.com/FroeMic/CDTM-Backend-Course/blob/master/tutorial/EventImage.jpg" width="700">
 
 1. [Introduction](#introduction)
 2. [Workshop Content](#workshop-content)
