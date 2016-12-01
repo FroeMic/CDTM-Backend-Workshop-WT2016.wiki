@@ -7,6 +7,6 @@
 * Git
 
 ## Operating System
-* [1. Windows](https://github.com/FroeMic/CDTM-Backend-Course/wiki/2-setup-instructions/1.1-Windows)
-* [2. MacOS](https://github.com/FroeMic/CDTM-Backend-Course/wiki/2-setup-instructions/1.2-MacOS)
-* [3. Linux (Ubuntu)](https://github.com/FroeMic/CDTM-Backend-Course/wiki/2-setup-instructions/1.3-Linux-(Ubuntu))
+* [1. Windows](https://github.com/FroeMic/CDTM-Backend-Course/wiki/1.1-Windows)
+* [2. MacOS](https://github.com/FroeMic/CDTM-Backend-Course/wiki/1.2-MacOS)
+* [3. Linux (Ubuntu)](https://github.com/FroeMic/CDTM-Backend-Course/wiki/1.3-Linux-(Ubuntu))
