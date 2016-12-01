@@ -3,6 +3,6 @@
 3. [Exercises] (https://github.com/FroeMic/CDTM-Backend-Course/wiki/3-Exercises)
   1. [Hello World] (https://github.com/FroeMic/CDTM-Backend-Course/wiki/3.1.1-Hello-World)
     1. [Hello World] (https://github.com/FroeMic/CDTM-Backend-Course/wiki/3.1.1-Hello-World)
-    2. [Python Challenges] (https://github.com/FroeMic/CDTM-Backend-Course/wiki/3.1.1-Python-Challenges)
-    3. [My First Server] (https://github.com/FroeMic/CDTM-Backend-Course/wiki/3.1.1-My-First-Server)
+    2. [Python Challenges] (https://github.com/FroeMic/CDTM-Backend-Course/wiki/3.1.2-Python-Challenges)
+    3. [My First Server] (https://github.com/FroeMic/CDTM-Backend-Course/wiki/3.1.3-My-First-Server)
 4. [Resources] (https://github.com/FroeMic/CDTM-Backend-Course/wiki/4-Resources)
