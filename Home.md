@@ -1,5 +1,5 @@
 
-<img src="https://github.com/FroeMic/CDTM-Backend-Course/wiki/images/hello.png" width="700">
+<img src="https://github.com/FroeMic/CDTM-Backend-Course/wiki/images/EventImage.png" width="700">
 
 # CDTM Backend Workshop
 
