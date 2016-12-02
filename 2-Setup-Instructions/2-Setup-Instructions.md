@@ -1,10 +1,13 @@
 
 *The goal of this tutorial is to get you up and running for the rest of the course. Especially the following things should be working after completing it:*
 * Chrome
+* Postman
 * IDE / text editor
 * Python 2.7.x
 * Flask
+* DB Browser for SQLite
 * Git
+* SourceTree
 
 ## Operating System
 * [1. Windows](https://github.com/FroeMic/CDTM-Backend-Course/wiki/1.1-Windows)
