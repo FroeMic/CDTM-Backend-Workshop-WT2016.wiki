@@ -1,4 +1,4 @@
-1. [Introduction] (wiki/Home)
-2. [Setup Instructions] (wiki/2-Setup-Instructions)
-3. [Exercises] (wiki/3-Exercises)
-4. [Resources] (wiki/4-Resources)
+1. [Introduction] (Home)
+2. [Setup Instructions] (2-Setup-Instructions)
+3. [Exercises] (3-Exercises)
+4. [Resources] (4-Resources)
