@@ -2,5 +2,5 @@
 2. [Setup Instructions] (2-Setup-Instructions)
 3. [Exercises] (3-Exercises)
   1. [Hello World] (3.1.1-Hello-World)
-  2. [Task App] (3.1.1-Serve-Frontend)
+  2. [Task App] (3.2.1-Serve-Frontend)
 4. [Resources] (4-Resources)

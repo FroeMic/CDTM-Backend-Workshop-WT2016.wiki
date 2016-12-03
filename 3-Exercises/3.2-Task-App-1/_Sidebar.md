@@ -5,5 +5,7 @@
     1. [Hello World] (3.1.1-Hello-World)
     2. [Python Challenges] (3.1.2-Python-Challenges)
     3. [My First Server] (3.1.3-My-First-Server)
-  2. [Task App] (3.1.1-Serve-Frontend)
+  2. [Task App] (3.2.1-Serve-Frontend)
+    1. [Serve Frontend] (3.2.1-Serve-Frontend)
+    2. [Object Modelling] (3.2.2-Object-Modelling)
 4. [Resources] (4-Resources)
