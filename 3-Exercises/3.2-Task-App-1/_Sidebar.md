@@ -7,6 +7,6 @@
     2. [Object Modeling] (3.2.2-Object-Modeling)
     3. [Get Tasks] (3.2.3-Get-Tasks)
     4. [Create Task] (3.2.4-Create-Task)
-    5. [Create Task] (3.2.5-Delete-Task)
-    6. [Create Task] (3.2.6-Update-Task)
+    5. [Delete Task] (3.2.5-Delete-Task)
+    6. [Update Task] (3.2.6-Update-Task)
 4. [Resources] (4-Resources)
