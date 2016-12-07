@@ -7,5 +7,6 @@
     3. [My First Server] (3.1.3-My-First-Server)
   2. [Task App] (3.2.1-Serve-Frontend)
     1. [Serve Frontend] (3.2.1-Serve-Frontend)
-    2. [Object Modelling] (3.2.2-Object-Modelling)
+    2. [Object Modeling] (3.2.2-Object-Modeling)
+    3. [Get Tasks] (3.2.3-Get-Tasks)
 4. [Resources] (4-Resources)
