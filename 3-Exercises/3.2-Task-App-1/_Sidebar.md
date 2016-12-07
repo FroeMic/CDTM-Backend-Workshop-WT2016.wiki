@@ -6,4 +6,5 @@
     1. [Serve Frontend] (3.2.1-Serve-Frontend)
     2. [Object Modeling] (3.2.2-Object-Modeling)
     3. [Get Tasks] (3.2.3-Get-Tasks)
+    4. [Create Task] (3.2.4-Create-Task)
 4. [Resources] (4-Resources)
