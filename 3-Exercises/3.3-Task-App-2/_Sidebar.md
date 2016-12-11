@@ -6,4 +6,5 @@
   3. [Task App 2] (3.3.1-Create-Database)
     1. [Create Database] (3.3.1-Create-Database)
     2. [Restructure Folders] (3.3.2-Restructure-Folders)
+    3. [Connect Database] (3.3.3-Connect-Database)
 4. [Resources] (4-Resources)
