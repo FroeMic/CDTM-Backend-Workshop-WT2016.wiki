@@ -1,7 +1,7 @@
 1. [Introduction] (Home)
 2. [Setup Instructions] (2-Setup-Instructions)
 3. [Exercises] (3-Exercises)
-  1. [Hello World] (3.1.1-Hello-World)
+  1. [Coding Exercises] (3.1.1-Hello-World)
   2. [Task App] (3.2.1-Serve-Frontend)
     1. [Serve Frontend] (3.2.1-Serve-Frontend)
     2. [Object Modeling] (3.2.2-Object-Modeling)
