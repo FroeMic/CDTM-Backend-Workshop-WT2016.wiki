@@ -5,5 +5,5 @@
   2. [Task App 1] (3.2.1-Serve-Frontend)
   3. [Task App 2] (3.3.1-Create-Database)
   4. [Task App 2] (3.4.1-Update-Database-Schema)
-      1. [Create Database] (3.4.1-Update-Database-Schema)
+      1. [Update Database Schema] (3.4.1-Update-Database-Schema)
 4. [Resources] (4-Resources)
