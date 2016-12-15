@@ -8,4 +8,5 @@
     2. [Restructure Folders] (3.3.2-Restructure-Folders)
     3. [Connect Database] (3.3.3-Connect-Database)
     4. [Upload Files] (3.3.4-Upload_Files)
+  4. [Task App 3] (3.4.1-Update-Database-Schema)
 4. [Resources] (4-Resources)

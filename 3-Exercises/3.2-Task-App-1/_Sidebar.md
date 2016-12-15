@@ -10,4 +10,5 @@
     5. [Delete Task] (3.2.5-Delete-Task)
     6. [Update Task] (3.2.6-Update-Task)
   3. [Task App 2] (3.3.1-Create-Database)
+  4. [Task App 3] (3.4.1-Update-Database-Schema)
 4. [Resources] (4-Resources)

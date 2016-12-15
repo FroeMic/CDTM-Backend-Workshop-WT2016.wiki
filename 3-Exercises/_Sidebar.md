@@ -4,4 +4,5 @@
   1. [Coding Exercises] (3.1.1-Hello-World)
   2. [Task App 1] (3.2.1-Serve-Frontend)
   3. [Task App 2] (3.3.1-Create-Database)
+  4. [Task App 3] (3.4.1-Update-Database-Schema)
 4. [Resources] (4-Resources)
