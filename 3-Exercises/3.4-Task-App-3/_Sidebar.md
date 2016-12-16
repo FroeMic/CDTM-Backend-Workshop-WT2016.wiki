@@ -9,4 +9,5 @@
       2. [CRUD Lists] (3.4.2-CRUD-Lists)
       3. [Register User] (3.4.3-Register-User)
       4. [Login Logout User] (3.4.4-Login-Logout-User)
+      5. [CRUD Collaborators] (3.4.5-CRUD-Collaborators)
 4. [Resources] (4-Resources)
