@@ -7,4 +7,5 @@
   4. [Task App 2] (3.4.1-Update-Database-Schema)
       1. [Update Database Schema] (3.4.1-Update-Database-Schema)
       2. [CRUD Lists] (3.4.2-CRUD-Lists)
+      3. [Register User] (3.4.3-Register-User)
 4. [Resources] (4-Resources)
